@@ -1,5 +1,8 @@
 # Ioniq Chargepower Reducer
 
+> [!WARNING]
+> **This project is not needed anymore.** The same functionality (adjustable charge current) is now integrated into the CCM software itself, see [Ioniq28Investigations/CCM_ChargeControlModule_PLC_CCS/patchingForFeatureAdjustableChargeCurrent](https://github.com/uhi22/Ioniq28Investigations/tree/main/CCM_ChargeControlModule_PLC_CCS/patchingForFeatureAdjustableChargeCurrent).
+
 ## Motivation
 
 The Hyundai Ioniq EV (28kWh) charges its battery with up to 67kW / 175A via CCS. This is around 2.5C, and leads to increased battery temperature up to 50°C at the second charging stop. Not good for a long car life. So the idea is: reduce the charging current in cases where the charging time does not matter.
